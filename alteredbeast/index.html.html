@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Altered Beast (Genesis)</title>
+
+  <!-- Set a nice background and remove margins -->
+  <style>
+    html,body { margin:0; height:100%; background:#000; }
+    #emulator { width: 100%; height: 100%; }
+  </style>
+
+  <!-- EmulatorJS configuration -->
+  <script>
+    // Tell the loader which core and which ROM to use
+    const EJS_player       = '#emulator';          // Div where emulator goes
+    const EJS_core         = 'segaMD';            // Genesis/MegaDrive core
+    const EJS_gameUrl      = 'altered_beast.bin'; // Your ROM file
+    const EJS_startOnLoaded = true;               // Auto-start when loaded
+  </script>
+</head>
+<body>
+  <!-- Emulator will fill this div -->
+  <div id="emulator"></div>
+
+  <!-- The loader script starts the emulator -->
+  <script src="js/loader.js"></script>
+</body>
+</html>
